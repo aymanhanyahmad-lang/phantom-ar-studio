@@ -4,7 +4,7 @@
 
 **A visual WebAR workspace that takes a student from a tracking marker to an independent website.**
 
-Designed and developed by **Ayman Hani Ahmad**. [Source repository](https://github.com/aymanhanyahmad-lang/phantom-ar-studio) · [Live builder on GitHub Pages](https://aymanhanyahmad-lang.github.io/phantom-ar-studio/) · [Architecture](docs/ARCHITECTURE.md) · [Technology](docs/TECHNOLOGY.md) · [User guide](docs/USER-GUIDE.md)
+Designed and developed by **Ayman Hani Ahmad**. [Source repository](https://github.com/aymanhanyahmad777/phantom-ar-studio) · [Live builder on GitHub Pages](https://aymanhanyahmad777.github.io/phantom-ar-studio/) · [Architecture](docs/ARCHITECTURE.md) · [Technology](docs/TECHNOLOGY.md) · [User guide](docs/USER-GUIDE.md)
 
 ## Why this project
 
