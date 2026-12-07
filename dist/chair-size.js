@@ -1,0 +1,2 @@
+export function chairScaleForHeight(dimensions,targetCM=90){const height=Number(dimensions.y),target=Number(targetCM)/100;if(!Number.isFinite(height)||height<=0||!Number.isFinite(target)||target<.2||target>3)throw Error('Enter a chair height between 20 and 300 cm.');return target/height}
+export function initialChairScale(dimensions){return dimensions.y>=.65&&dimensions.y<=1.3?1:chairScaleForHeight(dimensions,90)}

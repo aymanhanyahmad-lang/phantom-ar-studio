@@ -1,0 +1,15 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {correctedScale,generateCells,rotateCells,markerScore,encodePattern,safeName,esc} from '../dist/core.js';
+import {defaults} from '../dist/core.js';
+import {markerLayout,academic} from '../dist/pdf.js';
+test('new project begins with marker generation, without losing stable module IDs',()=>assert.equal(defaults().part,1));
+test('default marker is a 10 cm black square centered on A4',()=>{const l=markerLayout(defaults().marker.printMM);assert.equal(l.width,100);assert.equal(l.x,55);assert.equal(l.margin,55);assert.ok(l.y>60);assert.ok(l.y+l.width<240)});
+test('oversize marker cannot be cropped by an A4 page',()=>{for(const n of [0,201,Infinity,NaN])assert.throws(()=>markerLayout(n))});
+test('platform credit uses the new general identity',()=>{assert.equal(academic.professor,undefined);assert.equal(academic.credit,'Developed by Ayman Hani Ahmad')});
+test('academic calibration: 60 cm target, 48 observed',()=>assert.equal(correctedScale(1,60,48),1.25));
+test('repeated calibration multiplies current scale',()=>assert.equal(correctedScale(.5,60,48),.625));
+test('invalid calibration is rejected',()=>{for(const n of [0,-1,Infinity,NaN])assert.throws(()=>correctedScale(1,n,48))});
+test('seed is reproducible and project dependent',()=>{assert.deepEqual(generateCells('a',6),generateCells('a',6));assert.notDeepEqual(generateCells('a',6),generateCells('b',6))});
+test('four quarter turns restore pattern',()=>{const a=generateCells('rotation',6);let b=a;for(let i=0;i<4;i++)b=rotateCells(b,6);assert.deepEqual(a,b)});
+test('symmetric marker is rejected',()=>assert.equal(markerScore(Array(36).fill(1),6).valid,false));
+test('pattern contains four orientations with three 16 by 16 planes',()=>{const p=encodePattern({size:6,cells:generateCells('PHANTOM',6)}).trim().split(/\s+/).map(Number);assert.equal(p.length,4*3*16*16);assert.ok(p.every(v=>v===0||v===255));assert.deepEqual(p.slice(0,256),p.slice(256,512))});
+test('safe filenames and escaped user input',()=>{assert.equal(safeName('../Group 01/'), 'group-01');assert.equal(esc('<script>'), '&lt;script&gt;')});

@@ -1,0 +1,16 @@
+{
+  "name": "phantom-ar-builder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/core.test.mjs tests/export.test.mjs tests/identity.test.mjs tests/journey.test.mjs tests/ar-driver.test.mjs tests/cube-placement.test.mjs tests/education.test.mjs tests/workspace.test.mjs tests/cube-live.test.mjs tests/chair-size.test.mjs",
+    "check": "node --check dist/studio-app.js && node --check dist/studio-ui.js && node --check dist/models.js && node --check dist/exporter.js && node --check dist/import-assets.js",
+    "build": "node build-standalone.mjs"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "esbuild": "0.24.0"
+  }
+}

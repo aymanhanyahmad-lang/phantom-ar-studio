@@ -1,0 +1,10 @@
+node_modules/
+output/
+backups/
+publish/
+.openai/
+.env
+.env.*
+*.zip
+*.tar.gz
+*.log
