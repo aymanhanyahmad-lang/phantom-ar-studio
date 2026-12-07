@@ -1,0 +1,2 @@
+import{esc}from './core.js';import{studentRoster,studentCard}from './people.js';
+export function projectIdentity(state){const students=studentRoster(state);return `<section class="project-intro"><h1>${esc(state.title)}</h1><p>${esc(state.description)}</p><span>GROUP ${esc(state.group)}</span><div>${students.length?students.map(studentCard).join(''):'<button data-action="project">Add project owners</button>'}</div><p>Developed by Ayman Hani Ahmad</p></section>`}

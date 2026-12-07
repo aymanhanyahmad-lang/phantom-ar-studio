@@ -1,30 +1,60 @@
+<p align="center"><img src="assets/phantom-banner.svg" alt="PHANTOM AR STUDIO — Design beyond the screen" width="100%"></p>
+
 # PHANTOM AR STUDIO
 
-A no-code educational WebAR builder by Ayman Hani Ahmad. Create tracking markers, explore cube geometry, import furniture, adjust materials, design a project website and export it as a self-contained static site.
+**A visual WebAR workspace that takes a student from a tracking marker to an independent website.**
 
-## Run locally
+Designed and developed by **Ayman Hani Ahmad**. [Live builder](https://phantom-ar-studio-2027.zidjdhd6d.chatgpt.site/) · [Architecture](docs/ARCHITECTURE.md) · [Technology](docs/TECHNOLOGY.md) · [User guide](docs/USER-GUIDE.md)
 
-Requires Node.js 20 or newer.
+## Why this project
 
-```sh
+Students should be able to explore augmented reality without first building a web application. PHANTOM combines marker creation, 3D model inspection, material editing, live code explanations and website export in one browser workspace.
+
+## What you can do
+
+- Generate or import a tracking marker and download a matching pattern, PNG or print-ready PDF.
+- Change cube geometry, rotation, color and transparency while seeing a live, explained code excerpt.
+- Import GLB or GLTF with dependencies, inspect geometry and preserve model proportions.
+- Apply a measured chair height or restore original file dimensions.
+- Edit supported material properties and texture maps.
+- Explore marker-based AR and supported markerless furniture workflows.
+- Design a student website, enter student names and codes, inspect generated files and export a ZIP.
+- Work in a locally saved, responsive workspace with dark/light appearance and collapsible navigation.
+
+## Start locally
+
+Node.js 20+ is recommended. The checked-in browser files are ready to serve:
+
+~~~sh
 node server.mjs
-```
+~~~
 
-Open http://localhost:4173. The committed dist directory is ready to run without a build. Camera AR requires a supported device and a secure context.
+Open **http://localhost:4173**. Imported models and projects are stored in the browser; back them up before changing devices.
 
-## Development
+## Develop and verify
 
-```sh
+~~~sh
 npm install
 npm run check
 npm test
 npm run build
-```
+~~~
 
-Build regenerates student and AR browser runtime bundles. Third-party libraries and their licenses are stored under dist/vendor.
+Building regenerates the student and AR runtime bundles; it does not deploy the builder. See [Development](docs/DEVELOPMENT.md) and [Testing](docs/TESTING.md).
 
-## Source privacy
+## Project map
 
-Keep this repository private. Builder source archives are not distributed by the public application. User website exports contain the user project and its runtime assets. Do not copy repository archives, credentials, backups or deployment metadata into dist.
+| Directory | Purpose |
+|---|---|
+| dist/ | Runnable application source, styles, visitor runtimes and vendored dependencies |
+| tests/ | Geometry, identity, export, AR policy and generated-code checks |
+| docs/ | Product, architecture, technology and maintenance documentation |
+| assets/ | Repository presentation assets |
 
-GitHub Pages is not enabled by this repository. The existing hosted builder is maintained separately.
+## Honest boundaries
+
+A rendered preview does not prove real-device tracking accuracy. Camera AR depends on device/browser support, HTTPS, permission and lighting. The 90 cm chair fallback is an estimate, not a measurement. Uploaded GLB units are interpreted as meters; enter measured dimensions to calibrate. OBJ/MTL import and articulated furniture editing are not implemented.
+
+## Source ownership
+
+This repository is intended to remain **private**. The public builder does not provide its source archive. The JavaScript sent to a browser remains inspectable. Third-party dependencies retain their own licenses; see [Third-party notices](docs/THIRD-PARTY.md).
