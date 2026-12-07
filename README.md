@@ -6,6 +6,19 @@
 
 Designed and developed by **Ayman Hani Ahmad**. [Source repository](https://github.com/aymanhanyahmad777/phantom-ar-studio) · [Live builder on GitHub Pages](https://aymanhanyahmad777.github.io/phantom-ar-studio/) · [Architecture](docs/ARCHITECTURE.md) · [Technology](docs/TECHNOLOGY.md) · [User guide](docs/USER-GUIDE.md)
 
+## Built with
+
+![HTML5](assets/tech/html.svg) ![CSS3](assets/tech/css.svg) ![JavaScript](assets/tech/javascript.svg) ![Node.js](assets/tech/node.svg) ![Three.js](assets/tech/three.svg) ![WebGL](assets/tech/webgl.svg)
+
+| Layer | Languages and tools |
+|---|---|
+| Interface | HTML5, CSS3, JavaScript ES modules |
+| 3D and AR | Three.js, WebGL, A-Frame, AR.js, model-viewer |
+| Local tooling | Node.js, esbuild, node:test |
+| Editors and export | CodeMirror, Prettier, jsPDF, fflate |
+
+[Full technology breakdown](docs/TECHNOLOGY.md). GitHub's language chart measures source bytes; these badges identify the technologies actually used.
+
 ## Why this project
 
 Students should be able to explore augmented reality without first building a web application. PHANTOM combines marker creation, 3D model inspection, material editing, live code explanations and website export in one browser workspace.
