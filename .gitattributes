@@ -1,10 +1,11 @@
-# Count authored application code, even though the runnable source lives in dist.
-dist/*.html linguist-vendored=false linguist-generated=false
-dist/*.css linguist-vendored=false linguist-generated=false
-dist/*.js linguist-vendored=false linguist-generated=false
-# Third-party dependencies and compiled bundles are not authored source.
-dist/vendor/** linguist-vendored=true
-dist/student-runtime.js linguist-generated=true
-dist/ar-runtime.js linguist-generated=true
+# Authored application source is intentionally served from dist/.
+# Explicitly include the real HTML, CSS and JavaScript files in language statistics.
+dist/*.html linguist-language=HTML linguist-detectable -linguist-vendored -linguist-generated -linguist-documentation
+dist/*.css linguist-language=CSS linguist-detectable -linguist-vendored -linguist-generated -linguist-documentation
+dist/*.js linguist-language=JavaScript linguist-detectable -linguist-vendored -linguist-generated -linguist-documentation
 *.mjs linguist-language=JavaScript
-assets/** linguist-documentation=true
+# Keep dependencies and compiled output out of authored-language statistics.
+dist/vendor/** linguist-vendored
+dist/student-runtime.js linguist-generated
+dist/ar-runtime.js linguist-generated
+assets/** linguist-documentation
