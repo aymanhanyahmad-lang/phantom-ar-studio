@@ -18,4 +18,4 @@ Edit source modules first, rebuild runtime bundles when their sources change, th
 
 Do not commit node_modules, exported student projects, browser backups, credentials, environment files or hosting-provider metadata. Historical one-off migration scripts and generated archives are not required to run this maintained application. The production-ready source tree and relevant tests are included.
 
-Do not enable public source distribution or change repository visibility without the owner's instruction.
+The owner has authorized public source distribution on GitHub. Keep credentials, private backups and personal project exports out of the repository.

@@ -4,7 +4,7 @@
 
 **A visual WebAR workspace that takes a student from a tracking marker to an independent website.**
 
-Designed and developed by **Ayman Hani Ahmad**. [Live builder](https://phantom-ar-studio-2027.zidjdhd6d.chatgpt.site/) · [Architecture](docs/ARCHITECTURE.md) · [Technology](docs/TECHNOLOGY.md) · [User guide](docs/USER-GUIDE.md)
+Designed and developed by **Ayman Hani Ahmad**. [Source repository](https://github.com/aymanhanyahmad-lang/phantom-ar-studio) · [Live builder](https://phantom-ar-studio-2027.zidjdhd6d.chatgpt.site/) · [Architecture](docs/ARCHITECTURE.md) · [Technology](docs/TECHNOLOGY.md) · [User guide](docs/USER-GUIDE.md)
 
 ## Why this project
 
@@ -55,6 +55,6 @@ Building regenerates the student and AR runtime bundles; it does not deploy the 
 
 A rendered preview does not prove real-device tracking accuracy. Camera AR depends on device/browser support, HTTPS, permission and lighting. The 90 cm chair fallback is an estimate, not a measurement. Uploaded GLB units are interpreted as meters; enter measured dimensions to calibrate. OBJ/MTL import and articulated furniture editing are not implemented.
 
-## Source ownership
+## Source availability
 
-This repository is intended to remain **private**. The public builder does not provide its source archive. The JavaScript sent to a browser remains inspectable. Third-party dependencies retain their own licenses; see [Third-party notices](docs/THIRD-PARTY.md).
+The owner has authorized this repository to be **public**. Browse the source, documentation and tests here. The live builder does not provide a separate source-archive download. The JavaScript sent to a browser remains inspectable. Third-party dependencies retain their own licenses; see [Third-party notices](docs/THIRD-PARTY.md).
